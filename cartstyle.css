@@ -4,7 +4,7 @@
 }
 
 body {
-    background-image: url(static.GIF);
+    background-image: url('static.jpg');
     font-size: 30px;
     font-family: 'Courier New';
     font-weight: bolder text-align: center;
